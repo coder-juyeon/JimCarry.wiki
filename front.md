@@ -11,7 +11,7 @@
 <details>
 <summary> 회원관리 </summary>
 
-![퍼블리싱 창고등록페이지](https://user-images.githubusercontent.com/122768623/235556562-5cb185d9-ad25-423f-9124-9d80bb941591.png)
+![퍼블리싱 창고등록페이지](https://user-images.githubusercontent.com/122768623/235556807-a2812ed9-2bb1-41bd-8f31-bb60db407043.png)
 
 </details>
 
