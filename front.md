@@ -9,7 +9,7 @@
 
 ### 📷 View
 <details>
-<summary> 회원관리 </summary>
+<summary> 창고등록페이지 </summary>
 
 ![퍼블리싱 창고등록페이지](https://user-images.githubusercontent.com/122768623/235556807-a2812ed9-2bb1-41bd-8f31-bb60db407043.png)
 
