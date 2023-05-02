@@ -17,86 +17,41 @@
 
 ***
 
-## ✔️ 창고관리
- - Get 방식의 창고목록 조회, Criteria와 PageDTO를 이용해 페이징처리 구현
- - 상세보기 클릭 시 모달에서 Ajax를 사용하여 비동기 방식으로 DB에서 저장된 창고정보 조회
- - 상세보기 창고 조회 시 Post 방식으로 Ajax 비동기 통신 처리와 Redirct 방식 이용해 수정 기능 구현
- - Ajax를 이용한 REST 방식으로 삭제기능 구현
- - SearchDTO를 이용해 searchType과 keyword 검색 기준으로 이름과 주소 검색 기능 구현
+## ✔️ FAQ
+ - 자주하는 질문 목록에서 원하는 내용 클릭시 슬라이드로 상세보기 기능 제공
 
 ### 📷 View
 <details>
-<summary> 창고관리 </summary>
+<summary> FAQ</summary>
 
-![창고관리](https://user-images.githubusercontent.com/122762287/233547090-4a95c47d-11e0-4199-acf4-58352fcfbff1.PNG)
+![퍼블리싱 FAQ](https://user-images.githubusercontent.com/122768623/235557104-92f1e62d-2b62-4dbf-9405-e62a0f3834a5.png)
 
 </details>
 
 ***
 
-## ✔️ 문의관리
- - Get 방식의 문의목록 조회, Criteria와 PageDTO를 이용해 페이징처리 구현
- - 상세보기 클릭 시 모달에서 Ajax를 사용하여 비동기 방식으로 DB에서 저장된 문의 정보 조회
- - 상세보기 문의 조회 시 Post 방식으로 Ajax 비동기 통신 처리와 Redirct 방식 이용해 수정 기능 구현
- - Ajax를 이용한 REST 방식으로 삭제기능 구현
- - SearchDTO를 이용해 searchType과 keyword 검색 기준으로 이름과 아이디, 제목, 내용 검색 기능 구현
+## ✔️ 문의하기
+ - 문의할 제목과 5000자 이내의 내용 작성
+ - 최대 8장 까지 파일 첨부 기능 제공
 
 ### 📷 View
 <details>
-<summary> 문의관리 </summary>
+<summary> 문의하기</summary>
 
-![문의관리](https://user-images.githubusercontent.com/122762287/233547123-bdcae614-09c1-4c60-a84a-80baf80340b6.PNG)
+![퍼블리싱 문의하기](https://user-images.githubusercontent.com/122768623/235557413-4ead1dc3-1b2d-4995-81b1-77697d19faaf.png)
 
 </details>
 
 ***
 
-## ✔️ 리뷰관리
- - Get 방식의 리뷰목록 조회, Criteria와 PageDTO를 이용해 페이징처리 구현
- - 상세보기 클릭 시 모달에서 Ajax를 사용하여 비동기 방식으로 DB에서 저장된 리뷰정보와 이미지 파일 조회
- - 상세보기 리뷰 조회 시 Post 방식으로 Ajax 비동기 통신 처리와 Redirct 방식 이용해 상세 내용과 이미지파일 수정 기능 구현
- - Ajax를 이용한 REST 방식으로 삭제 기능 구현
- - SearchDTO를 이용해 searchType과 keyword 검색 기준으로 제목과 내용 검색 기능 구현
+## ✔️ 서비스 이용안내 페이지
+ - 창고 규격과 규격별 가격, 서비스 이용시 안내사항 제공
 
 ### 📷 View
 <details>
-<summary> 리뷰관리 </summary>
+<summary> 서비스 이용안내 페이지</summary>
 
-![리뷰관리](https://user-images.githubusercontent.com/122762287/233547154-0973ebf0-3a25-4c29-942c-de2501ef52e1.PNG)
-
-</details>
-
-***
-
-## ✔️ 결제내역
- - Get 방식의 결제목록 조회, Criteria와 PageDTO를 이용해 페이징처리 구현
- - 상세보기 클릭 시 모달에서 Ajax를 사용하여 비동기 방식으로 DB에서 저장된 결제정보 조회
- - Ajax를 이용한 REST 방식으로 삭제기능 구현
- - SearchDTO를 이용해 searchType과 keyword 검색 기준으로 창고위치와 창고크기 검색 기능 구현
-
-### 📷 View
-<details>
-<summary> 결제관리 </summary>
-
-![결제관리](https://user-images.githubusercontent.com/122762287/233547195-a744c7e9-62e5-43ff-9035-9e219ec75e5e.PNG)
-
-</details>
-
-***
-
-## ✔️ 공지사항
- - Get 방식의 공지사항 목록 조회, Criteria와 PageDTO를 이용해 페이징처리 구현
- - 상세보기 클릭 시 모달에서 Ajax를 사용하여 비동기 방식으로 DB에서 저장된 공지정보 조회
- - 상세보기 공지사항 조회 시 Post 방식으로 Ajax 비동기 통신 처리와 Redirct 방식 이용해 상세 내용 수정 기능 구현
- - 공지사항 작성 시 Post 방식으로 Ajax 비동기 통신 처리와 Redirct 방식을 이용한 공지 사항 작성 기능 구현
- - Ajax를 이용한 REST 방식으로 삭제 기능 구현
- - SearchDTO를 이용해 searchType과 keyword 검색 기준으로 제목과 내용 검색 기능 구현
-
-### 📷 View
-<details>
-<summary> 공지사항 </summary>
-
-![공지관리](https://user-images.githubusercontent.com/122762287/233547212-4ad9154b-dd8f-429b-b8ae-4450066beeda.PNG)
+![퍼블리싱 서비스이용안내페이지](https://user-images.githubusercontent.com/122768623/235557566-7e6af670-7b52-4f60-8706-eaee3aa8ee8d.png)
 
 </details>
 
