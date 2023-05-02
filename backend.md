@@ -1,18 +1,18 @@
-# 관리자페이지
+# 창고검색페이지
 ## ✔️ 백엔드 진행률
-![짐캐리 백엔드 진행률](https://user-images.githubusercontent.com/122762287/233580426-5de74635-d205-4abf-8157-9ee7542a3964.jpg)
+![짐캐리 백엔드진행도_김주연개인](https://user-images.githubusercontent.com/122768623/235558251-d7c934ea-6299-4e14-b0d5-578e06083320.jpg)
 
-## ✔️ 회원관리 
- - Get 방식의 회원목록 조회, Criteria와 PageDTO를 이용해 페이징처리 구현
- - 상세보기 클릭 시 모달에서 Ajax를 사용하여 비동기 방식으로 DB에서 저장된 회원정보 조회
- - Ajax를 이용한 REST 방식으로 삭제기능 구현
- - SearchDTO를 이용해 searchType과 keyword 검색 기준으로 이름과 주소 검색 기능 구현
+## ✔️ 창고검색 
+ - REST 방식의 창고목록 조회, Criteria와 PageDTO를 이용해 페이징처리 구현
+ - 필터 클릭 시 Ajax를 사용하여 비동기 방식으로 DB에서 저장된 필터에 해당되는 창고목록 조회
+ - SearchDTO를 이용해 searchType과 keyword 검색 기준으로 창고의 지역별, 사이즈별, 순서별, 키워드 기능 구현
+ - 4가지 필터 중복 가능 (지역별, 사이즈별, 순서별, 키워드)
 
 ### 📷 View
 <details>
-<summary> 회원관리 </summary>
+<summary> 창고검색 </summary>
 
-![회원관리](https://user-images.githubusercontent.com/122762287/233547038-35f2d1dc-7dc1-4ce2-805e-fd02b850f744.PNG)
+![검색페이지](https://user-images.githubusercontent.com/122768623/235559002-2915c4a0-5fb9-404c-941a-c6e9579a713c.png)
 
 </details>
 
