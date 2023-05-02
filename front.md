@@ -1,18 +1,17 @@
-# 관리자페이지
-## ✔️ 백엔드 진행률
-![짐캐리 백엔드 진행률](https://user-images.githubusercontent.com/122762287/233580426-5de74635-d205-4abf-8157-9ee7542a3964.jpg)
+# 창고등록페이지
+## ✔️ 퍼블리싱 진행률
+![짐캐리 퍼블리싱진행도_김주연개인](https://user-images.githubusercontent.com/122768623/235555228-06ba53e4-c499-499d-8ee1-00b9ee88ef81.jpg)
 
-## ✔️ 회원관리 
- - Get 방식의 회원목록 조회, Criteria와 PageDTO를 이용해 페이징처리 구현
- - 상세보기 클릭 시 모달에서 Ajax를 사용하여 비동기 방식으로 DB에서 저장된 회원정보 조회
- - Ajax를 이용한 REST 방식으로 삭제기능 구현
- - SearchDTO를 이용해 searchType과 keyword 검색 기준으로 이름과 주소 검색 기능 구현
+
+## ✔️ 창고등록페이지
+ - 창고를 등록하기 위한 페이지
+ - 창고제목, 소유주, 핸드폰번호, 창고사이즈, 창고주소, 창고상세주소, 창고 사진 첨부 입력받음
 
 ### 📷 View
 <details>
 <summary> 회원관리 </summary>
 
-![회원관리](https://user-images.githubusercontent.com/122762287/233547038-35f2d1dc-7dc1-4ce2-805e-fd02b850f744.PNG)
+![퍼블리싱 창고등록페이지](https://user-images.githubusercontent.com/122768623/235556562-5cb185d9-ad25-423f-9124-9d80bb941591.png)
 
 </details>
 
